@@ -33,6 +33,20 @@ The "Current version" column was added on 2026-12-05 by checking each tool's off
 | curl 8.23.0 | Same as book - 8.23.0 - [github.com/curl/curl/releases](https://github.com/curl/curl/releases) |
 | A web browser (to open the HTTPX HTML screenshot index) | Not a versioned tool |
 
+## Chapter 4: Connecting AI to Reconnaissance Tools with MCP
+
+| Tool / item (as listed in the book) | Current version (checked 2026-12-13) |
+| --- | --- |
+| Python 3.12 | 3.15.2 (latest stable) - [python.org/downloads](https://www.python.org/downloads/) |
+| Flask 3.1.3 | Same as book - 3.1.3 - [github.com/pallets/flask/releases](https://github.com/pallets/flask/releases) |
+| flask_cors 6.0.5 | Same as book - 6.0.5 - [pypi.org/project/Flask-Cors](https://pypi.org/project/Flask-Cors/) |
+| curl 8.24.0 | Same as book - 8.24.0 - [curl.se/download.html](https://curl.se/download.html) |
+| ngrok 3.8.0 | Current release v3.39.14 (released 11 Dec 2026) - [ngrok.com/docs/agent/changelog](https://ngrok.com/docs/agent/changelog) |
+| Ollama 0.40.22 | Same as book - v0.40.22 - [github.com/ollama/ollama/releases](https://github.com/ollama/ollama/releases) |
+| Open Web UI 0.14.0 | Same as book - v0.14.0 - [github.com/open-webui/open-webui/releases](https://github.com/open-webui/open-webui/releases) |
+| Subfinder 2.16.0 | Same as book - v2.16.0 (released 22 Aug 2026) - [github.com/projectdiscovery/subfinder/releases](https://github.com/projectdiscovery/subfinder/releases) |
+| HTTPX 1.13.1 | Same as book - v1.13.1 (released 7 Dec 2026) - [github.com/projectdiscovery/httpx/releases](https://github.com/projectdiscovery/httpx/releases) |
+
 ## Chapter 5: Using RAG and External Knowledge for Security Testing
 
 | Tool / item (as listed in the book) | Current version (checked 2026-12-05) |
@@ -121,4 +135,3 @@ The "Current version" column was added on 2026-12-05 by checking each tool's off
 | sqlmap 1.10.12 | DIFFERS: 1.10.11 (latest tag, 30 Oct 2026); the book's 1.10.12 does not exist as a tag - [github.com/sqlmapproject/sqlmap/tags](https://github.com/sqlmapproject/sqlmap/tags) |
 | Web search enabled in the LLM environment | Not a versioned tool |
 
-Chapter 4 is not included in this repo.
