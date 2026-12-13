@@ -9,6 +9,7 @@ Code, prompts and templates that go with the book on AI for security work (bug b
 | 1 | Bug Bounty Strategy and Program Selection | [Chapter01](Chapter01/) |
 | 2 | Building the AI Testing Environment | [Chapter02](Chapter02/) |
 | 3 | Reconnaissance and Asset Prioritization | [Chapter03](Chapter03/) |
+| 4 | Connecting AI to Reconnaissance Tools with MCP | [Chapter04](Chapter04/) |
 | 5 | Using RAG and External Knowledge for Security Testing | [Chapter05](Chapter05/) |
 | 6 | JavaScript Analysis and Vulnerability Validation | [Chapter06](Chapter06/) |
 | 7 | AI-Assisted API Testing with Postman | [Chapter07](Chapter07/) |
