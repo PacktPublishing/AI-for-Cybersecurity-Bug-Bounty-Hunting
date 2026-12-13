@@ -7,6 +7,7 @@ What each chapter folder contains.
 | 1 | [Chapter01](Chapter01/) | code-and-commands.md |
 | 2 | [Chapter02](Chapter02/) | code-and-commands.md |
 | 3 | [Chapter03](Chapter03/) | code-and-commands.md, configs/, prompts/ |
+| 4 | [Chapter04](Chapter04/) | code-and-commands.md, prompts-and-configs.md |
 | 5 | [Chapter05](Chapter05/) | prompts/ |
 | 6 | [Chapter06](Chapter06/) | code-and-commands.md, prompts/ |
 | 7 | [Chapter07](Chapter07/) | code-and-commands.md, configs/, prompts/ |
